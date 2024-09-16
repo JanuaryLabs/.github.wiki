@@ -1,0 +1,4 @@
+eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3MjM1NzAzOTIsImlkIjoiMDkxMjk0ODItMmExMS00NGJkLWE3NGMtNTVmNmQwODk1OGM5In0.vWiGhWt5Zi2xM2rPfh8pzICMp-azJF5JUpQdSDfqtKCLwA9etDdNTayu-N0PT1l5cbQDIDV5o3QYQpyxh6vaAg
+
+
+libsql://project-newsletter-ezzabuzaid.turso.io
